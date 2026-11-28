@@ -1,0 +1,462 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="color-scheme" content="light" />
+    <title>システム脆弱性 迅速診断・復旧サービス（パートナーサービス）｜AlumNET株式会社</title>
+    <meta name="description" content="Webサイト・業務システムの脆弱性を迅速に診断し、復旧・改善、定期保守まで対応するパートナーサービス。提供はAmanity、ご相談窓口はAlumNET。緊急診断パック100,000円〜、定期保守は月額45,000円から（すべて税抜）。" />
+    <link rel="canonical" href="https://alum-net.jp/lp/security/" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="AlumNET株式会社" />
+    <meta property="og:title" content="システム脆弱性 迅速診断・復旧サービス（パートナーサービス）｜AlumNET株式会社" />
+    <meta property="og:description" content="Webサイト・業務システムの脆弱性を迅速に診断し、復旧・改善、定期保守まで対応するパートナーサービス。提供はAmanity、ご相談窓口はAlumNET。緊急診断パック100,000円〜、定期保守は月額45,000円から（すべて税抜）。" />
+    <meta property="og:url" content="https://alum-net.jp/lp/security/" />
+    <meta property="og:image" content="https://alum-net.jp/assets/alumnet-logo-square-512.png" />
+    <meta property="og:locale" content="ja_JP" />
+    <meta name="twitter:card" content="summary" />
+    <link rel="icon" href="/assets/alumnet-logo-square-512.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700;800;900&display=swap" rel="stylesheet" />
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Service",
+      "name": "システム脆弱性 迅速診断・復旧サービス",
+      "serviceType": "システム脆弱性診断・復旧改善・定期保守",
+      "provider": { "@type": "Organization", "name": "株式会社Amanity", "url": "https://amanity.co.jp/" },
+      "broker": { "@type": "Organization", "name": "AlumNET株式会社", "url": "https://alum-net.jp/" },
+      "areaServed": "JP",
+      "url": "https://alum-net.jp/lp/security/",
+      "description": "Webサイト・業務システムの脆弱性診断、診断結果にもとづく復旧・改善、定期保守を提供するパートナーサービス。診断・改善・保守の実作業は株式会社Amanityが担当し、AlumNETはご相談窓口として紹介・販売を行う。価格はすべて税抜の標準価格。",
+      "offers": [
+        { "@type": "Offer", "name": "緊急診断パック（税抜・10万円〜）", "price": "100000", "priceCurrency": "JPY" },
+        { "@type": "Offer", "name": "復旧改善サービス（税抜・10万円〜、内容と規模により個別見積）", "price": "100000", "priceCurrency": "JPY" },
+        { "@type": "Offer", "name": "定期保守 ライト（税抜・月額）", "price": "45000", "priceCurrency": "JPY" },
+        { "@type": "Offer", "name": "定期保守 スタンダード（税抜・月額、改修作業は月8時間まで）", "price": "90000", "priceCurrency": "JPY" },
+        { "@type": "Offer", "name": "定期保守 プレミアム（税抜・月額、改修作業は月12時間まで、WAF利用料込み）", "price": "140000", "priceCurrency": "JPY" }
+      ]
+    }
+    </script>
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [
+        { "@type": "Question", "name": "このサービスは誰が提供していますか", "acceptedAnswer": { "@type": "Answer", "text": "診断・改善・保守の実作業は、協業パートナーの株式会社Amanityが担当します。AlumNETはご相談窓口として、サービスのご紹介とお問い合わせの受付を行います。" } },
+        { "@type": "Question", "name": "診断だけの依頼もできますか", "acceptedAnswer": { "@type": "Answer", "text": "できます。緊急診断パックのみのご依頼も可能で、復旧改善や定期保守の契約は必須ではありません。" } },
+        { "@type": "Question", "name": "診断すれば「安全」と保証されますか", "acceptedAnswer": { "@type": "Answer", "text": "いいえ。すべての脆弱性を見つけられるわけではないため、「安全です」とはお伝えしません。診断した範囲としていない範囲を報告書で明記します。" } },
+        { "@type": "Question", "name": "他社が運営するサイトも診断できますか", "acceptedAnswer": { "@type": "Answer", "text": "管理権限をお持ちのサイトのみが対象です。第三者のサイトの調査は受け付けません。" } },
+        { "@type": "Question", "name": "表示の金額はすべて税抜ですか", "acceptedAnswer": { "@type": "Answer", "text": "はい。掲載の金額はすべて税抜の標準価格です。復旧改善サービスは内容と規模により個別にお見積もりします。" } }
+      ]
+    }
+    </script>
+    <style>
+      :root {
+        --bg: #ffffff;
+        --bg-alt: #f4f7f8;
+        --surface: #ffffff;
+        --ink: #10233c;
+        --ink-2: #33445e;
+        --muted: #56677d;
+        --line: #dfe5ea;
+        --line-strong: #c6d0d8;
+        --navy: #10233c;
+        --navy-soft: #e9eef5;
+        --teal: #0e6b5c;
+        --teal-strong: #0a5347;
+        --teal-soft: #e4f1ee;
+        --shadow-sm: 0 6px 20px rgba(16,35,60,.07);
+        --radius: 16px;
+        color-scheme: light;
+      }
+      * { box-sizing: border-box; }
+      html { scroll-behavior: smooth; scroll-padding-top: 72px; }
+      @media (prefers-reduced-motion: reduce) {
+        html { scroll-behavior: auto; }
+        *, *::before, *::after { animation-duration: .001s !important; transition-duration: .001s !important; }
+      }
+      body {
+        margin: 0; background: var(--bg); color: var(--ink);
+        font-family: "Noto Sans JP", system-ui, -apple-system, "Hiragino Kaku Gothic ProN", sans-serif;
+        font-size: 16px; line-height: 1.8; -webkit-font-smoothing: antialiased; overflow-x: hidden;
+      }
+      a { color: inherit; }
+      h1, h2, h3, h4, p, ul, ol { margin-top: 0; }
+      .wrap { max-width: 1120px; margin: 0 auto; padding: 0 24px; }
+      .accent { color: var(--teal); }
+
+      .btn {
+        display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+        font-weight: 800; font-size: 1rem; line-height: 1.3; text-decoration: none;
+        padding: .85em 1.7em; border-radius: 999px; border: 1px solid transparent;
+        transition: transform .15s ease, background .2s ease, border-color .2s ease, color .2s ease;
+      }
+      .btn:active { transform: scale(.98); }
+      .btn-primary { background: var(--teal); color: #fff; }
+      .btn-primary:hover { background: var(--teal-strong); }
+      .btn-ghost { background: var(--surface); color: var(--ink); border-color: var(--line-strong); }
+      .btn-ghost:hover { border-color: var(--teal); color: var(--teal); }
+      .btn-sm { padding: .5em 1.2em; font-size: .9rem; white-space: nowrap; }
+
+      .site-head { position: sticky; top: 0; z-index: 20; background: rgba(255,255,255,.94); backdrop-filter: blur(8px); border-bottom: 1px solid var(--line); }
+      .site-head .wrap { display: flex; align-items: center; justify-content: space-between; gap: 28px; height: 60px; }
+      .brand { display: flex; align-items: center; gap: 10px; text-decoration: none; font-weight: 900; letter-spacing: .08em; font-size: .95rem; white-space: nowrap; }
+      .brand img { width: 28px; height: 28px; border-radius: 6px; display: block; }
+
+      .hero { padding: 72px 0 80px; background: linear-gradient(180deg, #fff 0%, var(--bg-alt) 100%); }
+      .hero-copy { max-width: 860px; }
+      .eyebrow { display: inline-block; font-size: .8rem; font-weight: 800; letter-spacing: .12em; color: var(--teal-strong); background: var(--teal-soft); padding: .35em 1.1em; border-radius: 999px; margin-bottom: 22px; }
+      .hero h1 { font-size: clamp(2rem, 5.6vw, 3.6rem); line-height: 1.3; font-weight: 900; margin: 0 0 .5em; }
+      .hero-lead { max-width: 740px; margin: 0 0 1.8em; font-size: clamp(1rem, 2.4vw, 1.12rem); font-weight: 500; color: var(--ink-2); }
+      .hero-cta { display: flex; flex-wrap: wrap; gap: 14px; margin-bottom: 18px; }
+      .hero-notes { display: flex; flex-wrap: wrap; gap: 6px 20px; font-size: .9rem; font-weight: 700; color: var(--ink-2); margin: 0; padding: 0; list-style: none; }
+      .hero-notes li::before { content: "✓ "; color: var(--teal); font-weight: 900; }
+
+      section { padding: 88px 0; }
+      .alt { background: var(--bg-alt); border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
+      .sec-head { margin-bottom: 44px; }
+      .sec-tag { display: inline-block; font-weight: 800; letter-spacing: .2em; font-size: .75rem; color: var(--teal-strong); background: var(--teal-soft); padding: .3em 1em; border-radius: 999px; margin-bottom: 16px; }
+      .sec-head h2 { font-size: clamp(1.8rem, 4.6vw, 2.7rem); line-height: 1.35; font-weight: 900; margin: 0 0 .4em; }
+      .sec-head p { color: var(--muted); max-width: 720px; margin: 0; font-weight: 500; }
+
+      .check-list { list-style: none; margin: 0; padding: 0; display: grid; gap: 12px; max-width: 860px; }
+      .check-list li { background: var(--surface); border: 1px solid var(--line); border-radius: 12px; padding: 16px 20px 16px 52px; position: relative; font-weight: 700; color: var(--ink-2); }
+      .check-list li::before { content: "!"; position: absolute; left: 18px; top: 16px; width: 22px; height: 22px; line-height: 22px; text-align: center; border-radius: 50%; background: var(--navy-soft); color: var(--navy); font-weight: 900; font-size: .8rem; }
+
+      .card-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+      .card-grid.two { grid-template-columns: repeat(2, 1fr); }
+      .card { border: 1px solid var(--line); border-radius: var(--radius); padding: 28px 26px; background: var(--surface); box-shadow: var(--shadow-sm); }
+      .card .no { display: block; font-size: 2.2rem; font-weight: 900; color: var(--teal); line-height: 1; margin-bottom: 12px; }
+      .card h3 { font-weight: 900; font-size: 1.25rem; line-height: 1.45; margin: 0 0 .5em; }
+      .card p { margin: 0; color: var(--ink-2); font-size: .95rem; font-weight: 500; }
+      .card ul { margin: 0; padding-left: 1.2em; color: var(--ink-2); font-size: .95rem; font-weight: 500; }
+      .role-label { display: inline-block; font-size: .78rem; font-weight: 800; letter-spacing: .08em; color: var(--teal-strong); background: var(--teal-soft); padding: .25em .9em; border-radius: 999px; margin-bottom: 12px; }
+
+      .flow-list { list-style: none; margin: 0; padding: 0; max-width: 860px; }
+      .flow-item { display: grid; grid-template-columns: 56px 1fr; gap: 0 22px; padding: 0 0 28px; position: relative; }
+      .flow-item:last-child { padding-bottom: 0; }
+      .flow-item::before { content: ""; position: absolute; left: 27px; top: 56px; bottom: 0; width: 2px; background: var(--line); }
+      .flow-item:last-child::before { display: none; }
+      .step-no { width: 56px; height: 56px; border-radius: 50%; display: grid; place-items: center; background: var(--teal-soft); color: var(--teal-strong); font-weight: 900; font-size: 1.1rem; }
+      .flow-item h3 { font-weight: 900; font-size: 1.2rem; margin: .5em 0 .2em; }
+      .flow-item p { margin: 0; color: var(--muted); font-weight: 500; }
+
+      .price-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; align-items: stretch; margin-bottom: 18px; }
+      .price-grid.two { grid-template-columns: repeat(2, 1fr); }
+      .price-card { border: 1px solid var(--line); border-radius: var(--radius); background: var(--surface); padding: 26px 22px; display: flex; flex-direction: column; }
+      .price-card.main { border: 2px solid var(--teal); box-shadow: var(--shadow-sm); }
+      .price-card h3 { font-weight: 900; font-size: 1.2rem; margin: 0 0 12px; }
+      .price-card .amount { font-weight: 900; font-size: 1.6rem; line-height: 1.3; margin: 0 0 12px; }
+      .price-card .amount small { font-size: .82rem; font-weight: 700; color: var(--muted); }
+      .price-card ul { list-style: none; margin: 0; padding: 12px 0 0; border-top: 1px solid var(--line); font-size: .9rem; font-weight: 500; color: var(--ink-2); }
+      .price-card ul li { padding: .2em 0 .2em 1.4em; position: relative; }
+      .price-card ul li::before { content: "✓"; position: absolute; left: 0; font-weight: 900; color: var(--teal); }
+      .price-card p { margin: 0; font-size: .9rem; color: var(--ink-2); font-weight: 500; }
+      .sub-head { font-weight: 900; font-size: 1.2rem; margin: 40px 0 16px; padding-left: 12px; border-left: 4px solid var(--teal); }
+      .note-box { border: 1px solid var(--line); background: var(--surface); border-radius: var(--radius); padding: 24px 26px; margin-top: 18px; }
+      .note-box h3 { font-weight: 900; font-size: 1.1rem; margin: 0 0 .5em; }
+      .note-box ul { margin: 0; padding-left: 1.2em; color: var(--ink-2); font-weight: 500; font-size: .95rem; }
+
+      .faq-list { max-width: 860px; }
+      .faq-item { border: 1px solid var(--line); border-radius: 14px; background: var(--surface); margin-bottom: 12px; overflow: hidden; }
+      .faq-item summary { list-style: none; cursor: pointer; display: flex; justify-content: space-between; align-items: center; gap: 16px; font-weight: 800; font-size: 1rem; padding: 18px 20px; line-height: 1.55; }
+      .faq-item summary::-webkit-details-marker { display: none; }
+      .faq-item summary::after { content: "＋"; flex: none; width: 30px; height: 30px; display: grid; place-items: center; background: var(--teal-soft); color: var(--teal-strong); border-radius: 50%; font-size: 1.05rem; line-height: 1; transition: transform .2s ease; }
+      .faq-item[open] summary::after { transform: rotate(45deg); }
+      .faq-item summary:focus-visible { outline: 2px solid var(--teal); outline-offset: -2px; }
+      .faq-a { padding: 0 20px 20px; color: var(--muted); font-weight: 500; }
+      .faq-a p { margin: 0; }
+
+      .final-cta { padding: 88px 0; }
+      .final-cta .wrap > div { background: var(--navy); color: #fff; border-radius: 26px; padding: 60px 48px; text-align: center; }
+      .final-cta h2 { font-size: clamp(1.8rem, 5vw, 2.9rem); line-height: 1.4; font-weight: 900; margin: 0 0 .5em; }
+      .final-cta p { margin: 0 auto 2em; max-width: 640px; font-weight: 500; color: #cbd6e4; }
+      .final-cta .btn-primary { background: #fff; color: var(--navy); font-size: 1.1rem; padding: .9em 2.2em; }
+      .final-cta .btn-primary:hover { background: var(--teal-soft); }
+
+      footer { border-top: 1px solid var(--line); padding: 40px 0 48px; }
+      footer .f-brand { font-weight: 900; letter-spacing: .12em; font-size: 1.02rem; margin: 0; }
+      footer p { color: var(--muted); font-size: .85rem; margin: .6em 0 0; }
+      footer a { color: var(--teal); }
+
+      @media (max-width: 980px) {
+        .card-grid, .card-grid.two, .price-grid, .price-grid.two { grid-template-columns: 1fr; }
+      }
+      @media (max-width: 600px) {
+        section { padding: 60px 0; }
+        .hero { padding: 44px 0 56px; }
+        .hero-cta .btn { width: 100%; }
+        .flow-item { grid-template-columns: 44px 1fr; gap: 0 14px; }
+        .step-no { width: 44px; height: 44px; font-size: .95rem; }
+        .flow-item::before { left: 21px; top: 44px; }
+        .final-cta { padding: 56px 0; }
+        .final-cta .wrap > div { padding: 40px 22px; }
+      }
+    </style>
+  </head>
+  <body>
+
+    <!-- ============ SITE HEADER ============ -->
+    <div class="site-head">
+      <div class="wrap">
+        <a class="brand" href="/"><img src="/assets/alumnet-logo-square-512.png" alt="" width="28" height="28" />AlumNET</a>
+        <a class="btn btn-primary btn-sm" href="https://docs.google.com/forms/d/e/1FAIpQLScFIHCpSUwW9EbqPbryuMRxY0Pc5Lsfc5-yn0AO8VSmFAM0IQ/viewform" target="_blank" rel="noopener">無料相談</a>
+      </div>
+    </div>
+
+    <!-- ============ HERO ============ -->
+    <header class="hero" id="top">
+      <div class="wrap">
+        <div class="hero-copy">
+          <span class="eyebrow">PARTNER SERVICE / SECURITY</span>
+          <h1>サイトの脆弱性を、<br /><span class="accent">迅速に診断し、直す</span>。</h1>
+          <p class="hero-lead">Webサイトや業務システムの脆弱性を診断し、診断結果にもとづく復旧・改善、その後の定期保守まで。協業パートナー Amanity が提供するサービスを、AlumNET がご相談窓口としてご紹介します。診断・改善・保守の実作業は Amanity が担当します。</p>
+          <div class="hero-cta">
+            <a class="btn btn-primary" href="https://docs.google.com/forms/d/e/1FAIpQLScFIHCpSUwW9EbqPbryuMRxY0Pc5Lsfc5-yn0AO8VSmFAM0IQ/viewform" target="_blank" rel="noopener">無料相談を申し込む <span aria-hidden="true">→</span></a>
+            <a class="btn btn-ghost" href="#pricing">料金を見る</a>
+          </div>
+          <ul class="hero-notes">
+            <li>緊急診断パック 100,000円〜（税抜）</li>
+            <li>定期保守 月額45,000円〜（税抜）</li>
+            <li>診断のみの依頼もOK</li>
+          </ul>
+        </div>
+      </div>
+    </header>
+    <main>
+
+      <!-- ============ ROLES ============ -->
+      <section id="roles">
+        <div class="wrap">
+          <div class="sec-head">
+            <span class="sec-tag">ROLES</span>
+            <h2>提供元と役割分担</h2>
+            <p>本サービスは AlumNET の自社サービスではなく、パートナーサービスです。</p>
+          </div>
+          <div class="card-grid two">
+            <article class="card">
+              <span class="role-label">提供・実作業</span>
+              <h3>株式会社Amanity</h3>
+              <ul>
+                <li>脆弱性の診断と報告書の作成</li>
+                <li>診断結果にもとづく復旧・改善の作業</li>
+                <li>定期保守（監視・更新・レポート）</li>
+              </ul>
+            </article>
+            <article class="card">
+              <span class="role-label">ご相談窓口</span>
+              <h3>AlumNET株式会社</h3>
+              <ul>
+                <li>サービスのご紹介とお問い合わせの受付</li>
+                <li>ご相談内容の整理と、Amanity へのおつなぎ</li>
+                <li>診断・改善・保守の実作業は行いません</li>
+              </ul>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ PROBLEMS ============ -->
+      <section class="alt" id="problems">
+        <div class="wrap">
+          <div class="sec-head">
+            <span class="sec-tag">PROBLEMS</span>
+            <h2>こんな課題にお応えします</h2>
+          </div>
+          <ul class="check-list">
+            <li>使っている言語やライブラリ、サーバーの状態を把握できていない</li>
+            <li>サイトを作った制作会社と連絡が取れず、保守の窓口がない</li>
+            <li>社内に担当者がいない。更新してサイトが壊れないかも不安</li>
+            <li>公表された重大な脆弱性に、自社サイトが該当するか確認したい</li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- ============ OFFER ============ -->
+      <section id="offer">
+        <div class="wrap">
+          <div class="sec-head">
+            <span class="sec-tag">OFFER</span>
+            <h2>サービス内容</h2>
+            <p>診断から復旧、保守まで、必要な段階から選べます。</p>
+          </div>
+          <div class="card-grid">
+            <article class="card">
+              <span class="no">01</span>
+              <h3>緊急診断パック</h3>
+              <ul>
+                <li>ライブラリの版数診断と、システムの脆弱性診断</li>
+                <li>危険度を判定した診断報告書（PDF）をお渡し</li>
+                <li>診断までを行い、更新や復旧は行いません</li>
+                <li>目安は即日〜数日</li>
+              </ul>
+            </article>
+            <article class="card">
+              <span class="no">02</span>
+              <h3>復旧改善サービス</h3>
+              <ul>
+                <li>診断結果にもとづき、推奨内容とお見積もりを提示</li>
+                <li>承諾後に着手。バックアップ、テスト環境での検証、本番更新、動作確認、再診断の順で実施</li>
+                <li>作業内容を作業報告書で報告</li>
+              </ul>
+            </article>
+            <article class="card">
+              <span class="no">03</span>
+              <h3>定期保守</h3>
+              <ul>
+                <li>死活監視、脆弱性情報の調査、定期アップデート</li>
+                <li>月次レポートで状況を報告</li>
+                <li>上位プランは、障害対応・改修作業・WAFの運用まで</li>
+              </ul>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ PRICING ============ -->
+      <section class="alt" id="pricing">
+        <div class="wrap">
+          <div class="sec-head">
+            <span class="sec-tag">PRICING</span>
+            <h2>料金</h2>
+            <p>掲載の金額はすべて税抜の標準価格です。</p>
+          </div>
+          <h3 class="sub-head">診断・復旧</h3>
+          <div class="price-grid two">
+            <article class="price-card main">
+              <h3>緊急診断パック</h3>
+              <p class="amount">100,000円〜<small>（税抜）</small></p>
+              <ul>
+                <li>サイトの脆弱性を迅速に診断</li>
+                <li>診断報告書つき</li>
+              </ul>
+            </article>
+            <article class="price-card">
+              <h3>復旧改善サービス</h3>
+              <p class="amount">100,000円〜<small>（税抜）</small></p>
+              <ul>
+                <li>診断結果にもとづく復旧・改善</li>
+                <li>内容と規模により個別にお見積もり</li>
+              </ul>
+            </article>
+          </div>
+          <h3 class="sub-head">定期保守（月額）</h3>
+          <div class="price-grid">
+            <article class="price-card">
+              <h3>ライト</h3>
+              <p class="amount">月額45,000円<small>（税抜）</small></p>
+              <ul>
+                <li>死活監視・月次レポート</li>
+                <li>脆弱性情報の調査（月2回）</li>
+                <li>定期アップデート（年4回）</li>
+              </ul>
+            </article>
+            <article class="price-card main">
+              <h3>スタンダード</h3>
+              <p class="amount">月額90,000円<small>（税抜）</small></p>
+              <ul>
+                <li>ライトの内容に加えて</li>
+                <li>緊急アップデート・システム障害対応</li>
+                <li>改修作業は月8時間まで</li>
+              </ul>
+            </article>
+            <article class="price-card">
+              <h3>プレミアム</h3>
+              <p class="amount">月額140,000円<small>（税抜）</small></p>
+              <ul>
+                <li>スタンダードの内容に加えて</li>
+                <li>改修作業は月12時間まで</li>
+                <li>WAFの導入・運用（利用料込み）</li>
+              </ul>
+            </article>
+          </div>
+          <div class="note-box">
+            <h3>料金に関する注意</h3>
+            <ul>
+              <li>金額はすべて税抜の標準価格です</li>
+              <li>復旧改善サービスは、内容と規模により個別にお見積もりします（古い環境からの移行など、大きな作業は個別見積もりです）</li>
+              <li>定期保守の改修作業が上限時間を超える場合は、事前にお見積もりします</li>
+              <li>保守プランごとの作業内容の詳細は、<a href="https://amanity.co.jp/services/vulnerability-response" target="_blank" rel="noopener">Amanity の公式ページ</a>をご確認ください</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ FLOW ============ -->
+      <section id="flow">
+        <div class="wrap">
+          <div class="sec-head">
+            <span class="sec-tag">FLOW</span>
+            <h2>進め方</h2>
+          </div>
+          <ol class="flow-list">
+            <li class="flow-item"><span class="step-no">01</span><div><h3>無料相談（AlumNET）</h3><p>現状とお困りごとを伺い、必要な内容を整理します</p></div></li>
+            <li class="flow-item"><span class="step-no">02</span><div><h3>緊急診断（Amanity）</h3><p>診断対象の情報をお預かりし、診断と報告書の作成を行います</p></div></li>
+            <li class="flow-item"><span class="step-no">03</span><div><h3>復旧・改善（Amanity）</h3><p>診断結果にもとづく提案とお見積もりに、ご納得いただいた場合のみ着手します</p></div></li>
+            <li class="flow-item"><span class="step-no">04</span><div><h3>定期保守（Amanity）</h3><p>ご希望に応じて、継続的な監視・更新を行います。保守の契約は必須ではありません</p></div></li>
+          </ol>
+        </div>
+      </section>
+
+      <!-- ============ NOTES ============ -->
+      <section class="alt" id="notes">
+        <div class="wrap">
+          <div class="sec-head">
+            <span class="sec-tag">NOTES</span>
+            <h2>できること・できないこと</h2>
+          </div>
+          <div class="note-box" style="margin-top:0">
+            <ul>
+              <li>診断しても「安全です」とはお伝えしません。すべての脆弱性を見つけられるわけではなく、診断した範囲としていない範囲は報告書に明記されます</li>
+              <li>診断の対象は、管理権限をお持ちのサイトに限ります。第三者のサイトの調査は受け付けません</li>
+              <li>作業前にバックアップを取り、作業後に画面や機能の動作を確認します</li>
+              <li>対応は平日の日中です</li>
+              <li>ShopifyやBASEなど、サーバーの更新をサービス提供会社が行う環境は、更新の対象外です</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ FAQ ============ -->
+      <section id="faq">
+        <div class="wrap">
+          <div class="sec-head">
+            <span class="sec-tag">FAQ</span>
+            <h2>よくあるご質問</h2>
+          </div>
+          <div class="faq-list">
+            <details class="faq-item"><summary>このサービスは誰が提供していますか</summary><div class="faq-a"><p>診断・改善・保守の実作業は、協業パートナーの株式会社Amanityが担当します。AlumNETはご相談窓口として、サービスのご紹介とお問い合わせの受付を行います。</p></div></details>
+            <details class="faq-item"><summary>診断だけの依頼もできますか</summary><div class="faq-a"><p>できます。緊急診断パックのみのご依頼も可能で、復旧改善や定期保守の契約は必須ではありません。</p></div></details>
+            <details class="faq-item"><summary>診断すれば「安全」と保証されますか</summary><div class="faq-a"><p>いいえ。すべての脆弱性を見つけられるわけではないため、「安全です」とはお伝えしません。診断した範囲としていない範囲を報告書で明記します。</p></div></details>
+            <details class="faq-item"><summary>他社が運営するサイトも診断できますか</summary><div class="faq-a"><p>管理権限をお持ちのサイトのみが対象です。第三者のサイトの調査は受け付けません。</p></div></details>
+            <details class="faq-item"><summary>表示の金額はすべて税抜ですか</summary><div class="faq-a"><p>はい。掲載の金額はすべて税抜の標準価格です。復旧改善サービスは内容と規模により個別にお見積もりします。</p></div></details>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ FINAL CTA ============ -->
+      <section class="final-cta">
+        <div class="wrap">
+          <div>
+            <h2>まずは無料相談で、状況の整理から</h2>
+            <p>AlumNETが窓口となり、現状のお困りごとを伺います。診断・改善・保守の実作業は、パートナーのAmanityが担当します。</p>
+            <a class="btn btn-primary" href="https://docs.google.com/forms/d/e/1FAIpQLScFIHCpSUwW9EbqPbryuMRxY0Pc5Lsfc5-yn0AO8VSmFAM0IQ/viewform" target="_blank" rel="noopener">無料相談を申し込む <span aria-hidden="true">→</span></a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <div class="wrap">
+        <p class="f-brand">AlumNET株式会社</p>
+        <p>AI × 採用のHRプラットフォーム支援</p>
+        <p>本ページのサービスは、株式会社Amanityが提供するパートナーサービスです。AlumNETはご相談窓口です。サービスの詳細：<a href="https://amanity.co.jp/services/vulnerability-response" target="_blank" rel="noopener">Amanity 公式ページ</a></p>
+        <p><a href="/">トップページ</a> ／ <a href="/privacy.html">プライバシーポリシー</a> ／ <a href="/terms.html">利用規約</a></p>
+        <p><a href="https://x.com/AlumnetCeo" target="_blank" rel="noopener">X（@AlumnetCeo）</a> ／ <a href="https://www.threads.com/@aiworkhacklab_jp" target="_blank" rel="noopener">Threads</a> ／ <a href="https://www.instagram.com/aiworkhacklab_jp/" target="_blank" rel="noopener">Instagram</a> ／ <a href="https://www.youtube.com/@AIWorkHackLab" target="_blank" rel="noopener">YouTube</a> ／ <a href="https://www.linkedin.com/company/alu%EF%BD%8Dnet%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE" target="_blank" rel="noopener">LinkedIn</a></p>
+        <p>© AlumNET</p>
+      </div>
+    </footer>
+  </body>
+</html>
