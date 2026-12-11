@@ -1,4 +1,4 @@
-/* AIナビゲーター アルム — 第1段（用意された案内文の表示のみ。API接続なし） */
+/* AIナビゲーター 伊藤綾 — 第1段（用意された案内文の表示のみ。API接続なし） */
 (function () {
   'use strict';
   if (window.__aoiNavigator) return;
@@ -12,7 +12,7 @@
     whitepaper: { label: 'ホワイトペーパーのページを見る', href: 'https://alum-net.jp/lp/whitepaper/' }
   };
 
-  var GREETING = 'こんにちは。AlumNETのAIナビゲーターのアルムです。サービスや研修について、気になっていることをお聞かせください。下から選んでいただいても構いません。';
+  var GREETING = 'こんにちは。AlumNETのAIナビゲーターの伊藤綾です。サービスや研修について、気になっていることをお聞かせください。下から選んでいただいても構いません。';
   var FALLBACK = 'ご質問ありがとうございます。その内容は選択肢にないため、無料相談フォームからお問い合わせください。担当者が回答します。';
   var NOTE = 'このナビゲーターはAIです。表示される回答は、あらかじめ用意された案内文です。金額・条件の確定は担当者が行います。';
 
@@ -79,7 +79,7 @@
     fab.setAttribute('aria-expanded', 'false');
     fab.setAttribute('aria-controls', 'aoi-panel');
     var fabText = el('span', 'aoi-fab-text');
-    fabText.appendChild(el('span', 'aoi-fab-main', 'アルムに相談'));
+    fabText.appendChild(el('span', 'aoi-fab-main', '伊藤綾に相談'));
     fabText.appendChild(el('span', 'aoi-fab-sub', 'AIナビゲーター'));
     var fabAvatar = el('span', 'aoi-avatar');
     fabAvatar.setAttribute('aria-hidden', 'true');
@@ -90,11 +90,11 @@
     var panel = el('section', 'aoi-panel');
     panel.id = 'aoi-panel';
     panel.setAttribute('role', 'dialog');
-    panel.setAttribute('aria-label', 'AIナビゲーター アルム');
+    panel.setAttribute('aria-label', 'AIナビゲーター 伊藤綾');
 
     var head = el('div', 'aoi-head');
     var headText = el('div', 'aoi-head-text');
-    headText.appendChild(el('span', 'aoi-name', 'アルム'));
+    headText.appendChild(el('span', 'aoi-name', '伊藤綾'));
     headText.appendChild(el('span', 'aoi-role', 'AIナビゲーター'));
     var close = el('button', 'aoi-close', '×');
     close.type = 'button';
