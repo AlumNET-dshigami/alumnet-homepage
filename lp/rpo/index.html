@@ -156,10 +156,46 @@
       footer p { color: var(--muted); font-size: .85rem; margin: .6em 0 0; }
       footer a { color: var(--teal); }
 
+      /* speed-senkou */
+      .speed-em { color: var(--teal); font-weight: 900; }
+      .speed-principle { border: 2px solid var(--teal); border-radius: var(--radius); background: var(--teal-soft); padding: 26px 28px; margin: 0 0 22px; }
+      .speed-principle h3 { font-weight: 900; font-size: 1.3rem; line-height: 1.5; margin: 0 0 .4em; color: var(--navy); }
+      .speed-principle p { margin: 0; color: var(--ink-2); font-weight: 500; }
+      .speed-stats { display: grid; grid-template-columns: repeat(2, 1fr); gap: 18px; margin: 0 0 22px; }
+      .speed-stat { border: 1px solid var(--line); border-radius: var(--radius); background: var(--surface); padding: 22px 24px; }
+      .speed-stat h3 { font-weight: 900; font-size: 1.05rem; margin: 0 0 .5em; }
+      .speed-stat ul { margin: 0; padding-left: 1.2em; color: var(--ink-2); font-size: .95rem; font-weight: 500; }
+      .speed-src { display: block; margin-top: .7em; font-size: .78rem; color: var(--muted); font-weight: 500; line-height: 1.6; }
+      .speed-table-wrap { border: 1px solid var(--line); border-radius: var(--radius); background: var(--surface); overflow: hidden; margin: 0 0 12px; }
+      .speed-table { width: 100%; border-collapse: collapse; font-size: .95rem; }
+      .speed-table th, .speed-table td { text-align: left; padding: 14px 18px; border-bottom: 1px solid var(--line); vertical-align: top; }
+      .speed-table thead th { background: var(--navy); color: #fff; font-weight: 800; font-size: .9rem; }
+      .speed-table tbody tr:last-child td { border-bottom: 0; }
+      .speed-table td:first-child { font-weight: 800; }
+      .speed-table td:nth-child(2) { font-weight: 800; color: var(--teal); }
+      .speed-table td:nth-child(3) { color: var(--ink-2); font-weight: 500; }
+      .speed-notes { margin: 0 0 28px; padding-left: 1.2em; font-size: .88rem; color: var(--muted); font-weight: 500; }
+      .speed-sub { font-weight: 900; font-size: 1.2rem; margin: 36px 0 14px; }
+      .speed-cta { border: 1px solid var(--line); border-radius: var(--radius); background: var(--bg-alt); padding: 28px 28px; margin-top: 32px; }
+      .speed-cta h3 { font-weight: 900; font-size: 1.25rem; margin: 0 0 .4em; }
+      .speed-cta p { margin: 0 0 1.2em; color: var(--ink-2); font-weight: 500; }
+      .speed-cta .btns { display: flex; flex-wrap: wrap; gap: 12px; }
+      .speed-banner { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px; border: 1px solid var(--line-strong); border-radius: var(--radius); background: var(--surface); padding: 22px 26px; margin-top: 18px; }
+      .speed-banner strong { display: block; font-weight: 900; font-size: 1.05rem; }
+      .speed-banner span { font-size: .9rem; color: var(--muted); font-weight: 500; }
       @media (max-width: 980px) {
         .card-grid, .card-grid.two, .price-grid, .fit-grid { grid-template-columns: 1fr; }
       }
       @media (max-width: 600px) {
+        .speed-stats { grid-template-columns: 1fr; }
+        .speed-principle, .speed-cta { padding: 22px 20px; }
+        .speed-table thead { display: none; }
+        .speed-table, .speed-table tbody, .speed-table tr, .speed-table td { display: block; width: 100%; }
+        .speed-table tr { border-bottom: 1px solid var(--line); padding: 12px 0; }
+        .speed-table tbody tr:last-child { border-bottom: 0; }
+        .speed-table td { border: 0; padding: 3px 18px; }
+        .speed-table td:first-child { font-size: 1rem; }
+        .speed-banner .btn, .speed-cta .btn { width: 100%; }
         section { padding: 60px 0; }
         .hero { padding: 44px 0 56px; }
         .hero-cta .btn { width: 100%; }
@@ -252,6 +288,97 @@
               <li>現場に定着する運用の伴走</li>
               </ul>
             </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ SPEED SENKOU ============ -->
+      <section id="speed">
+        <div class="wrap">
+          <div class="sec-head">
+            <span class="sec-tag">AlumNETのRPOの特徴</span>
+            <h2>スピード×クオリティ。返信と日程調整は<span class="speed-em">24時間以内</span></h2>
+            <p>選考の遅さで辞退・志望度低下を経験した候補者は40.8%。ストレスの1位は「書類選考の結果連絡の遅さ」です（ワークポート調査、2026年9月）。AlumNETのRPOは、速さを感覚ではなく工程ごとのリードタイム基準「スピード選考」として公開し、週次レポートで実測を報告します。</p>
+          </div>
+
+          <div class="speed-principle">
+            <h3>候補者への返信と日程調整（候補日の提示）は、すべて<span class="speed-em">24時間以内</span>。</h3>
+            <p>判断そのものに時間がかかる場合も、<span class="speed-em">24時間以内</span>に「いつまでにご連絡するか」を伝えます。無言の待機を作らないことが、辞退防止の第一歩です。</p>
+          </div>
+
+          <div class="speed-stats">
+            <div class="speed-stat">
+              <h3>市場平均：中途採用の応募〜内定承諾は平均31.5日</h3>
+              <ul>
+                <li>応募〜面接：12.1日</li>
+                <li>一次面接〜内定：11.0日</li>
+                <li>内定通知〜承諾：8.9日</li>
+                <li>内定辞退率：15.0%（2024年の9.3%から上昇）</li>
+              </ul>
+              <span class="speed-src">出典：マイナビ「中途採用状況調査2026年版（2025年実績）」人事担当者1,500名</span>
+            </div>
+            <div class="speed-stat">
+              <h3>スピード選考の目安：応募〜内定通知 約10営業日（2週間）</h3>
+              <ul>
+                <li>市場平均（応募〜内定 約23日）より約1週間短い設計</li>
+                <li>選考の遅さで辞退・志望度低下：40.8%</li>
+                <li>書類選考の結果連絡の遅さ：64.6%</li>
+              </ul>
+              <span class="speed-src">出典：ワークポート調査（2026年9月）。応募〜内定約23日は上記マイナビ調査の応募〜面接＋一次面接〜内定の合算</span>
+            </div>
+          </div>
+
+          <h3 class="speed-sub">スピード選考基準</h3>
+          <div class="speed-table-wrap">
+            <table class="speed-table">
+              <thead><tr><th>工程</th><th>基準</th><th>運用の型</th></tr></thead>
+              <tbody>
+                <tr><td>応募受付→一次連絡</td><td>24時間以内</td><td>自動返信は即時、人の連絡も24時間以内</td></tr>
+                <tr><td>書類選考→結果連絡</td><td>2営業日以内</td><td>書類は事実確認に絞る。迷う候補者は通す</td></tr>
+                <tr><td>書類通過→面接候補日の提示</td><td>24時間以内</td><td>結果連絡と同時に候補日を提示する</td></tr>
+                <tr><td>面接実施→結果連絡</td><td>24時間以内</td><td>面接直後に独立評価、当日合議</td></tr>
+                <tr><td>面接と面接の間隔</td><td>3営業日以内に次回実施</td><td>結果連絡の時点で次回枠を仮押さえ</td></tr>
+                <tr><td>最終面接→内定通知・条件提示</td><td>2営業日以内</td><td>条件は最終面接前に社内合意しておく</td></tr>
+                <tr><td>内定提示→承諾フォロー</td><td>48時間以内に面談・電話</td><td>回答期限は1週間目安、延長相談可を明記</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <ul class="speed-notes">
+            <li>スカウト起点の場合：返信→面談候補の提示は24時間以内、カジュアル面談→次アクション連絡は3営業日以内、応募意思確認→選考開始は2営業日以内</li>
+            <li>※基準はAlumNETが運用で守る目標であり、達成を保証するものではありません</li>
+          </ul>
+
+          <h3 class="speed-sub">クオリティとの両立</h3>
+          <ul class="check-list">
+            <li>評価基準を先に決め、面接評価は独立記入→合議。速さのために判断を雑にしない</li>
+            <li>連絡文面は下書き→承認→送信。合否判断と条件提示は人が行う</li>
+            <li>工程が基準を超えたら2営業日で検知し、担当と理由を可視化する滞留アラート</li>
+            <li>週次レポートで工程別リードタイムの中央値を報告。数字で現在地を共有する</li>
+          </ul>
+
+          <h3 class="speed-sub">スピード選考のよくある質問</h3>
+          <div class="faq-list">
+            <details class="faq-item"><summary>スピード選考の基準は、すべての職種で同じですか。</summary><div class="faq-a"><p>大原則（返信・日程調整は24時間以内）は共通です。工程別の基準は、職種や選考ステップ数に応じて開始時にすり合わせます。</p></div></details>
+            <details class="faq-item"><summary>自社の選考が遅いかどうかは、どう測ればよいですか。</summary><div class="faq-a"><p>候補者ごとに工程の開始日時と完了日時を記録し、工程別の中央値を出すことが第一歩です。無料相談では、現在の選考フローを伺いながら、どこで待たせているかの整理から行います。</p></div></details>
+            <details class="faq-item"><summary>速くすることで、見極めの質は落ちませんか。</summary><div class="faq-a"><p>評価基準を先に決め、面接評価は独立記入から合議へ進める型を前提にしています。短縮するのは結果連絡と日程調整の往復であり、判断そのものではありません。</p></div></details>
+            <details class="faq-item"><summary>現場の確認が遅れて書類選考が止まっています。対応できますか。</summary><div class="faq-a"><p>書類は事実確認に絞り、確認期限を2営業日として関係者で合意する運用から整えます。滞留は週次レポートで担当と理由を可視化し、候補者へは期限を先に伝えます。</p></div></details>
+            <details class="faq-item"><summary>スカウト代行でも同じ基準で運用しますか。</summary><div class="faq-a"><p>スカウト返信への対応は24時間以内に面談候補を提示する基準で運用します。返信が来た直後の対応速度が、面談設定率を左右するためです。</p></div></details>
+          </div>
+
+          <div class="speed-cta">
+            <h3>自社の工程別リードタイムを、まず測ることから</h3>
+            <p>どの工程で候補者を待たせているかが見えれば、改善の優先順位は決まります。無料相談で、現状と優先順位の整理から。</p>
+            <div class="btns">
+              <a class="btn btn-primary" href="https://docs.google.com/forms/d/e/1FAIpQLScFIHCpSUwW9EbqPbryuMRxY0Pc5Lsfc5-yn0AO8VSmFAM0IQ/viewform" target="_blank" rel="noopener">無料相談を申し込む <span aria-hidden="true">→</span></a>
+            </div>
+          </div>
+
+          <div class="speed-banner">
+            <div>
+              <strong>無料資料：スピード選考の設計</strong>
+              <span>工程別リードタイム基準表・運用の型・導入4週間ロードマップ・記入例シート3種（全26ページ・PDF）</span>
+            </div>
+            <a class="btn btn-primary" href="/lp/whitepaper/speed/">ホワイトペーパー「スピード選考の設計」をダウンロード <span aria-hidden="true">→</span></a>
           </div>
         </div>
       </section>
