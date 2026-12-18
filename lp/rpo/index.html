@@ -183,6 +183,10 @@
       .speed-banner { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px; border: 1px solid var(--line-strong); border-radius: var(--radius); background: var(--surface); padding: 22px 26px; margin-top: 18px; }
       .speed-banner strong { display: block; font-weight: 900; font-size: 1.05rem; }
       .speed-banner span { font-size: .9rem; color: var(--muted); font-weight: 500; }
+      /* ai-human */
+      #ai-human .speed-table td:nth-child(2) { font-weight: 500; color: var(--ink-2); }
+      #ai-human .speed-table td:nth-child(3) { font-weight: 700; color: var(--ink); }
+      .speed-stat p { margin: 0; color: var(--ink-2); font-size: .95rem; font-weight: 500; }
       @media (max-width: 980px) {
         .card-grid, .card-grid.two, .price-grid, .fit-grid { grid-template-columns: 1fr; }
       }
@@ -380,6 +384,45 @@
             </div>
             <a class="btn btn-primary" href="/lp/whitepaper/speed/">ホワイトペーパー「スピード選考の設計」をダウンロード <span aria-hidden="true">→</span></a>
           </div>
+        </div>
+      </section>
+
+      <!-- ============ AI AND HUMAN ============ -->
+      <section class="alt" id="ai-human">
+        <div class="wrap">
+          <div class="sec-head">
+            <span class="sec-tag">AI AND HUMAN</span>
+            <h2>作業はAI、判断は人。分け方を公開しています</h2>
+            <p>AlumNETのRPOは、AIに任せる作業と、人が行う判断を工程ごとに分けて運用します。AI任せでも、人任せでもない設計です。連絡文面は下書き→承認→送信の順で進み、合否判断と条件提示は必ず人が行います。</p>
+          </div>
+          <div class="speed-table-wrap">
+            <table class="speed-table">
+              <thead><tr><th>工程</th><th>AIがやる</th><th>人がやる（最終判断）</th></tr></thead>
+              <tbody>
+                <tr><td>要件定義</td><td>求人票・ペルソナ・検索条件の下書き、競合求人の整理</td><td>必須／歓迎の線引き、優先順位の決定</td></tr>
+                <tr><td>母集団形成</td><td>候補者ピックアップ、条件との照合・採点の下書き</td><td>送る／送らないの最終決定</td></tr>
+                <tr><td>スカウト</td><td>文面の下書き、条件の具体（年収レンジ・働き方）の抜けチェック</td><td>文面承認。LinkedIn／ビズリーチは送信も人の手</td></tr>
+                <tr><td>応募対応</td><td>返信文の下書き、台帳記録、滞留アラート</td><td>候補者への返信内容の承認、選考合否の判断</td></tr>
+                <tr><td>日程調整</td><td>候補日提示の下書き、リマインド、24時間以内の滞留検知</td><td>面接官への依頼・再依頼、辞退が続いた面接官のフォロー</td></tr>
+                <tr><td>面接・オファー</td><td>面接メモの整理、条件提示資料の下書き</td><td>面接でのアトラクト、オファー年収・条件の決定、承諾前の不安解消</td></tr>
+                <tr><td>週次改善</td><td>送信枠消化率・返信率・面談移行率の集計、止まっている段階の診断下書き</td><td>改善要素を1つ選ぶ判断、要件・文面の変更承認</td></tr>
+                <tr><td>アルムナイ・採用広報</td><td>投稿・案内文の下書き、反応の集計</td><td>関係構築そのもの、声をかける相手とタイミングの決定</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <div class="speed-stats">
+            <article class="speed-stat">
+              <h3>日程調整はAI、面接官のフォローは人</h3>
+              <p>候補日提示とリマインドはAIで進みます。一方で、辞退が続いた面接官に次の面接をお願いするのは人の仕事です。面接官のモチベーション管理まで含めて、選考が止まらない運用を設計します。</p>
+            </article>
+            <article class="speed-stat">
+              <h3>承認を通ってから、外に出る</h3>
+              <p>AIの下書きは人の承認を通ってから候補者へ届きます。媒体によっては送信自体も人の手に残します。速さの基準（返信・日程調整は24時間以内）とセットで、工程ごとの実測を週次レポートで報告します。</p>
+            </article>
+          </div>
+          <ul class="speed-notes">
+            <li>※AIの活用範囲は媒体特性やご要件により異なります。開始時に工程ごとの分け方をすり合わせます。</li>
+          </ul>
         </div>
       </section>
 
