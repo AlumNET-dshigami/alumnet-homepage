@@ -1,0 +1,876 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="color-scheme" content="light" />
+    <meta name="theme-color" content="#063f35" />
+    <title>採用タイプ診断｜AlumNET</title>
+    <meta name="description" content="12問の二択で、採用の進め方の傾向を16タイプに分ける診断です（約2分）。得意なこと、弱点、最初の一手が分かります。AlumNET" />
+    <link rel="canonical" href="https://alum-net.jp/shindan-type/" />
+    <meta property="og:title" content="採用タイプ診断｜AlumNET" />
+    <meta property="og:description" content="12問・約2分・16タイプ。あなたの採用の進め方の傾向と、最初の一手が分かります。" />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://alum-net.jp/shindan-type/" />
+    <meta property="og:image" content="https://alum-net.jp/shindan-type/og.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="採用タイプ診断｜AlumNET" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="採用タイプ診断｜AlumNET" />
+    <meta name="twitter:description" content="12問・約2分・16タイプ。あなたの採用の進め方の傾向と、最初の一手が分かります。" />
+    <meta name="twitter:image" content="https://alum-net.jp/shindan-type/og.png" />
+
+    <link rel="icon" href="/favicon.ico" sizes="any" />
+    <link rel="icon" type="image/png" sizes="48x48" href="/favicon-48x48.png" />
+    <link rel="icon" type="image/png" sizes="96x96" href="/favicon-96x96.png" />
+    <link rel="icon" type="image/png" sizes="192x192" href="/favicon-192x192.png" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+
+    <style>
+      :root {
+        --deep: #063f35;
+        --deep-2: #0a5446;
+        --teal: #0e7a70;
+        --mint: #bfe8da;
+        --mint-soft: #eaf6f1;
+        --bg-soft: #f3f7f5;
+        --ink: #16241f;
+        --ink-soft: #42544d;
+        --ink-faint: #5d6f68;
+        --line: #d3e0da;
+        --radius: 14px;
+      }
+      * { box-sizing: border-box; }
+      html { -webkit-text-size-adjust: 100%; }
+      body {
+        margin: 0;
+        background: var(--bg-soft);
+        color: var(--ink);
+        font-family: "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Hiragino Sans", "Yu Gothic", Meiryo, sans-serif;
+        font-size: 16px;
+        line-height: 1.75;
+        line-break: strict;
+        overflow-wrap: anywhere;
+      }
+      h1, h2, h3, p, ul, dl, dd { margin: 0; }
+      ul { padding: 0; list-style: none; }
+      h1, h2, h3, .phrase { word-break: auto-phrase; text-wrap: balance; }
+      p, dd { text-wrap: pretty; }
+      a { color: var(--teal); }
+      button { font-family: inherit; }
+      a:focus-visible, button:focus-visible { outline: 3px solid var(--teal); outline-offset: 2px; }
+      [hidden] { display: none !important; }
+
+      .wrap { max-width: 680px; margin: 0 auto; padding: 20px 16px 56px; }
+      .brand { display: flex; align-items: baseline; gap: 10px; padding: 6px 2px 18px; }
+      .brand .logo { font-weight: 900; font-size: 20px; letter-spacing: 0.04em; color: var(--deep); }
+      .brand .logo span { color: var(--teal); }
+      .brand .tag { font-size: 12px; color: var(--ink-faint); letter-spacing: 0.08em; }
+      footer { text-align: center; font-size: 12px; color: var(--ink-faint); padding: 22px 0 0; }
+
+      .panel { background: #fff; border: 1px solid var(--line); border-radius: var(--radius); overflow: hidden; }
+      .pad { padding: 28px 20px; }
+      @media (min-width: 640px) {
+        .wrap { padding-top: 32px; }
+        .pad { padding: 40px 44px; }
+      }
+
+      .btn {
+        display: block; width: 100%; padding: 15px 18px;
+        border: 1.5px solid transparent; border-radius: 10px;
+        font-size: 16px; font-weight: 700; line-height: 1.6;
+        text-align: center; text-decoration: none; cursor: pointer;
+      }
+      .btn-primary { background: var(--deep); color: #fff; }
+      .btn-primary:hover { background: var(--deep-2); }
+      .btn-line { background: #fff; color: var(--deep); border-color: var(--deep); }
+      .btn-line:hover { background: var(--mint-soft); }
+
+      /* 導入 */
+      .hero { background: var(--deep); color: #fff; }
+      .hero h1 { font-size: 34px; line-height: 1.35; font-weight: 900; margin-bottom: 10px; }
+      .hero-meta { color: var(--mint); font-weight: 700; margin-bottom: 14px; }
+      @media (min-width: 640px) { .hero h1 { font-size: 42px; } }
+      .axes { margin-bottom: 28px; border-top: 1px solid var(--line); }
+      .axes li {
+        display: grid; grid-template-columns: 5em 1fr; gap: 12px; align-items: center;
+        padding: 12px 0; border-bottom: 1px solid var(--line);
+      }
+      .axes .axis-name { font-weight: 700; font-size: 14px; color: var(--ink-faint); }
+      .axes .pair { display: flex; align-items: center; gap: 10px; }
+      .axes .pair b {
+        display: inline-grid; place-items: center; width: 40px; height: 40px;
+        border-radius: 8px; font-size: 20px; background: var(--mint-soft); color: var(--deep);
+      }
+      .axes .pair span { font-size: 13px; color: var(--ink-faint); }
+      .privacy { font-size: 13px; color: var(--ink-faint); text-align: center; margin-top: 14px; }
+      .disclaimer { font-size: 13px; color: var(--ink-faint); line-height: 1.8; }
+      .intro .disclaimer { border-top: 1px solid var(--line); margin-top: 24px; padding-top: 18px; }
+
+      /* 質問 */
+      .progress-meta { display: flex; justify-content: space-between; font-size: 13px; color: var(--ink-faint); margin-bottom: 8px; }
+      .progress-meta strong { color: var(--deep); }
+      .progress { height: 8px; background: var(--line); border-radius: 999px; overflow: hidden; margin-bottom: 30px; }
+      .progress-fill { height: 100%; width: 0; background: var(--teal); transition: width 0.25s ease; }
+      @media (prefers-reduced-motion: reduce) { .progress-fill { transition: none; } }
+      .q-text { font-size: 22px; line-height: 1.55; color: var(--deep); margin-bottom: 22px; }
+      .q-text:focus { outline: none; }
+      .choices { display: grid; gap: 12px; }
+      .choice {
+        display: block; width: 100%; min-height: 76px; padding: 18px;
+        background: #fff; color: var(--ink); border: 1.5px solid #8ba79d; border-radius: 12px;
+        font-size: 16px; line-height: 1.6; text-align: left; cursor: pointer;
+      }
+      @media (hover: hover) { .choice:hover { border-color: var(--teal); background: var(--mint-soft); } }
+      .choice.selected { border-color: var(--teal); background: var(--mint); }
+      .back { margin-top: 18px; padding: 8px 2px; border: 0; background: none; color: var(--ink-faint); font-size: 14px; cursor: pointer; }
+      .back:hover { color: var(--deep); text-decoration: underline; }
+
+      /* 結果: 見出し */
+      .result-hero { background: var(--deep); color: #fff; text-align: center; }
+      .result-label { font-size: 13px; font-weight: 700; color: var(--mint); margin-bottom: 6px; }
+      .type-name { font-size: 28px; font-weight: 900; line-height: 1.4; margin-bottom: 18px; }
+      .type-name:focus { outline: none; }
+      @media (min-width: 640px) { .type-name { font-size: 36px; } }
+      .tiles { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; max-width: 360px; margin: 0 auto 16px; }
+      .tiles span {
+        display: grid; place-items: center; aspect-ratio: 1; border-radius: 10px;
+        background: #fff; color: var(--deep); font-size: 34px; font-weight: 900; line-height: 1;
+      }
+      .tiles span:nth-child(even) { background: var(--mint); }
+      .catch { font-size: 17px; font-weight: 700; }
+      .strengths { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; max-width: 360px; margin: 16px auto 0; }
+      .strengths li { font-size: 12px; line-height: 1.5; color: var(--mint); border-top: 1px solid var(--deep-2); padding-top: 8px; }
+      .strengths b { display: block; font-size: 13px; color: #fff; }
+
+      /* 結果: 本文 */
+      .sec { margin-top: 30px; }
+      .sec-first { margin-top: 0; }
+      .to-mine { margin-bottom: 24px; }
+      .sec h3 { font-size: 15px; color: var(--teal); margin-bottom: 8px; }
+      .summary { font-size: 17px; }
+      .traits { margin-top: 30px; border-top: 2px solid var(--deep); border-bottom: 1px solid var(--line); }
+      .traits > div { padding: 18px 0; }
+      .traits > div + div { border-top: 1px solid var(--line); }
+      .traits h3 { font-size: 15px; margin-bottom: 4px; color: var(--deep); }
+      .quote {
+        margin: 0; padding: 14px 18px; background: var(--mint-soft);
+        border-radius: 14px 14px 14px 2px; font-size: 17px; font-weight: 700; color: var(--deep);
+      }
+      .voice { padding-left: 16px; border-left: 3px solid var(--mint); color: var(--ink-soft); }
+      .note { font-size: 12px; color: var(--ink-faint); margin-top: 4px; }
+      .partner {
+        display: flex; align-items: center; gap: 14px; padding: 14px 0;
+        border-top: 1px solid var(--line); border-bottom: 1px solid var(--line);
+        text-decoration: none; color: var(--ink);
+      }
+      .partner:hover { background: var(--mint-soft); }
+      .partner .code { flex: 0 0 auto; padding: 6px 8px; border: 1.5px solid var(--deep); border-radius: 8px; font-weight: 900; color: var(--deep); font-size: 14px; }
+      .partner .name { display: block; font-weight: 700; }
+      .partner .desc { display: block; font-size: 13px; color: var(--ink-faint); }
+      .words div { display: grid; grid-template-columns: 2.4em 1fr; gap: 10px; padding: 8px 0; border-bottom: 1px dashed var(--line); }
+      .words dt { font-weight: 900; font-size: 20px; color: var(--deep); }
+      .step { background: var(--mint); border-radius: var(--radius); padding: 22px 20px; margin-top: 34px; }
+      .step h3 { color: var(--deep); font-size: 13px; }
+      .step .step-title { font-size: 20px; font-weight: 900; color: var(--deep); line-height: 1.5; margin-bottom: 8px; }
+      .support { margin-top: 14px; padding-top: 12px; border-top: 1px solid var(--teal); font-size: 14px; }
+      .support a { color: var(--deep); font-weight: 700; }
+
+      .share { margin-top: 32px; text-align: center; }
+      .share h3 { font-size: 15px; color: var(--deep); margin-bottom: 10px; }
+      .share-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 8px; }
+      @media (min-width: 640px) { .share-grid { grid-template-columns: repeat(4, 1fr); } }
+      .share-grid .btn { font-size: 14px; padding: 11px 8px; }
+      .copy-status { min-height: 1.6em; margin-top: 8px; font-size: 13px; color: var(--teal); user-select: text; }
+
+      .cta { margin-top: 20px; display: grid; gap: 10px; }
+      .cta .btn-primary { font-size: 18px; padding: 18px; }
+
+      .list-sec { margin-top: 40px; }
+      .list-sec h3 { font-size: 17px; color: var(--deep); margin-bottom: 12px; }
+      .type-list { display: grid; grid-template-columns: repeat(2, 1fr); border-top: 1px solid var(--line); column-gap: 12px; }
+      @media (min-width: 640px) { .type-list { grid-template-columns: repeat(4, 1fr); } }
+      .type-list a { display: block; height: 100%; padding: 10px 4px; border-bottom: 1px solid var(--line); text-decoration: none; color: var(--ink); }
+      .type-list a:hover { background: var(--mint-soft); }
+      .type-list b { display: block; font-size: 16px; color: var(--teal); }
+      .type-list span { display: block; font-size: 12.5px; line-height: 1.5; word-break: auto-phrase; }
+      .type-list a[aria-current="true"] { background: var(--deep); color: #fff; }
+      .type-list a[aria-current="true"] b { color: var(--mint); }
+      .restart { margin-top: 26px; }
+      .result-body .disclaimer { margin-top: 24px; }
+    </style>
+  </head>
+  <body>
+    <div class="wrap">
+      <header class="brand">
+        <div class="logo">Alum<span>NET</span></div>
+        <div class="tag">採用の仕組み化支援</div>
+      </header>
+
+      <main>
+        <noscript><p>この診断を使うには、JavaScriptを有効にしてください。</p></noscript>
+
+        <section id="screen-intro" class="panel intro" aria-label="診断のご案内">
+          <div class="hero pad">
+            <h1>採用タイプ診断</h1>
+            <p class="hero-meta">12問・約2分・16タイプ</p>
+            <p>二択の質問に答えると、あなたの採用の進め方の傾向が分かります。得意なこと、弱点、最初の一手もあわせて表示します。</p>
+          </div>
+          <div class="pad">
+            <ul class="axes" aria-label="診断で見る4つの軸">
+              <li><span class="axis-name">集め方</span><span class="pair"><b>攻</b><span>か</span><b>縁</b></span></li>
+              <li><span class="axis-name">見極め</span><span class="pair"><b>数</b><span>か</span><b>人</b></span></li>
+              <li><span class="axis-name">進め方</span><span class="pair"><b>速</b><span>か</span><b>丁</b></span></li>
+              <li><span class="axis-name">回し方</span><span class="pair"><b>型</b><span>か</span><b>匠</b></span></li>
+            </ul>
+            <button type="button" class="btn btn-primary" id="btn-start">診断をはじめる</button>
+            <p class="privacy">名前やメールアドレスの入力はありません。</p>
+            <p class="disclaimer">この診断は、採用の進め方の傾向を楽しみながら振り返るためのものです。候補者の採用・評価の判断には使わないでください。</p>
+          </div>
+        </section>
+
+        <section id="screen-quiz" class="panel" aria-label="診断の質問" hidden>
+          <div class="pad">
+            <div class="progress-meta">
+              <strong id="q-count"></strong>
+              <span id="q-pct"></span>
+            </div>
+            <div class="progress" id="progress" role="progressbar" aria-label="回答の進み具合" aria-valuemin="0" aria-valuemax="12" aria-valuenow="0">
+              <div class="progress-fill" id="progress-fill"></div>
+            </div>
+            <h2 class="q-text" id="q-text" tabindex="-1"></h2>
+            <div class="choices" id="choices" role="group" aria-labelledby="q-text"></div>
+            <button type="button" class="back" id="btn-back">← 前の質問に戻る</button>
+          </div>
+        </section>
+
+        <article id="screen-result" class="panel" aria-label="診断結果" hidden>
+          <div class="result-hero pad">
+            <p class="result-label" id="r-label"></p>
+            <h2 class="type-name" id="r-name" tabindex="-1"></h2>
+            <div class="tiles" id="r-tiles" role="img"></div>
+            <p class="catch phrase" id="r-catch"></p>
+            <ul class="strengths" id="r-strengths" aria-label="軸の強さ"></ul>
+          </div>
+
+          <div class="result-body pad">
+            <a class="btn btn-line to-mine" id="to-mine" href="#" hidden>自分の結果に戻る</a>
+
+            <section class="sec sec-first">
+              <h3>こんな採用になります</h3>
+              <p class="summary" id="r-summary"></p>
+            </section>
+
+            <div class="traits">
+              <div><h3>得意</h3><p id="r-good"></p></div>
+              <div><h3>弱点</h3><p id="r-weak"></p></div>
+            </div>
+
+            <section class="sec">
+              <h3>よく言うひとこと</h3>
+              <p class="quote" id="r-quote"></p>
+            </section>
+
+            <section class="sec">
+              <h3>候補者から見ると</h3>
+              <p class="voice" id="r-voice"></p>
+              <p class="note">タイプのイメージをもとにした創作です。</p>
+            </section>
+
+            <section class="sec">
+              <h3>相方に置くなら</h3>
+              <a class="partner" id="r-partner" href="#">
+                <span class="code" id="r-partner-code"></span>
+                <span>
+                  <span class="name" id="r-partner-name"></span>
+                  <span class="desc">4つの軸がすべて逆のタイプです</span>
+                </span>
+              </a>
+            </section>
+
+            <section class="sec">
+              <h3>採用の言葉で言うと</h3>
+              <dl class="words" id="r-words"></dl>
+            </section>
+
+            <section class="step">
+              <h3>最初の一手</h3>
+              <p class="step-title phrase" id="r-step-title"></p>
+              <p id="r-step"></p>
+              <p class="support">合う支援：<strong id="r-support-name"></strong><br /><a id="r-support-link" href="/"></a></p>
+            </section>
+
+            <section class="share" id="r-share">
+              <h3>結果をシェアする</h3>
+              <div class="share-grid">
+                <a class="btn btn-line" id="share-x" data-share="x" target="_blank" rel="noopener noreferrer" href="#">X</a>
+                <a class="btn btn-line" id="share-linkedin" data-share="linkedin" target="_blank" rel="noopener noreferrer" href="#">LinkedIn</a>
+                <a class="btn btn-line" id="share-threads" data-share="threads" target="_blank" rel="noopener noreferrer" href="#">Threads</a>
+                <button type="button" class="btn btn-line" id="share-copy">リンクコピー</button>
+              </div>
+              <p class="copy-status" id="copy-status" role="status"></p>
+            </section>
+
+            <div class="cta">
+              <button type="button" class="btn btn-line" id="btn-take" hidden>自分のタイプを診断する</button>
+              <a class="btn btn-primary" id="cta-shindan" href="/shindan/">無料採用診断で詰まりを見る</a>
+              <a class="btn btn-line" id="cta-consult" href="https://docs.google.com/forms/d/e/1FAIpQLSeaHN_UYZyA2nk_xLJMPum9GD8SKXyLCy8KVdveTMd3Y43HDw/viewform" target="_blank" rel="noopener">無料相談で、現状と優先順位の整理から</a>
+            </div>
+
+            <section class="list-sec">
+              <h3>16タイプ一覧</h3>
+              <ul class="type-list" id="r-list"></ul>
+            </section>
+
+            <button type="button" class="back restart" id="btn-restart">もう一度診断する</button>
+            <p class="disclaimer">この診断は、採用の進め方の傾向を楽しみながら振り返るためのものです。候補者の採用・評価の判断には使わないでください。</p>
+          </div>
+        </article>
+      </main>
+
+      <footer>© AlumNET</footer>
+    </div>
+
+    <script>
+      (function () {
+        "use strict";
+
+        /* LOGIC-START */
+        var AXES = [
+          { name: "集め方", poles: ["攻", "縁"], words: ["スカウトで取りに行く", "応募・紹介・アルムナイの縁を育てる"] },
+          { name: "見極め", poles: ["数", "人"], words: ["基準と数字で見る", "対話と相性で見る"] },
+          { name: "進め方", poles: ["速", "丁"], words: ["速く決める", "丁寧に伴走する"] },
+          { name: "回し方", poles: ["型", "匠"], words: ["仕組みとAIで回す", "担当者の工夫で回す"] }
+        ];
+
+        /* 選択肢の1番目が各軸の poles[0]、2番目が poles[1]。3問ごとに1つの軸。 */
+        var QUESTIONS = [
+          ["欲しい人がいたら？", "まず声をかける", "まず知ってもらう場を作る"],
+          ["採用で効くのは？", "候補者リストの質", "社員・退職者からの紹介"],
+          ["母集団はどう作る？", "媒体とスカウトで作る", "発信とイベントで育てる"],
+          ["書類選考は？", "基準表でそろえる", "担当者の目利きを信じる"],
+          ["面接で大事なのは？", "評価項目の一致", "話したときの手応え"],
+          ["採用の振り返りは？", "数字から入る", "候補者の声から入る"],
+          ["良い候補者とは？", "早く決めないと逃げる", "納得するまで話すべき"],
+          ["日程調整は？", "24時間以内が原則", "相手の都合を最優先"],
+          ["内定後は？", "入社日を早く固める", "不安を一つずつ潰す"],
+          ["スカウト文は？", "型とAIで安定させる", "相手ごとに書き分ける"],
+          ["採用の回し方は？", "担当が変わっても同じ品質", "その人だからできる採用"],
+          ["改善はどこから？", "手順を直すことから", "人の動きを変えることから"]
+        ];
+        var PER_AXIS = 3;
+
+        /* answers: 12個の 0 / 1。戻り値の bits は軸ごとの 0 / 1、counts は多数派の票数。 */
+        function diagnose(answers) {
+          if (!answers || answers.length !== QUESTIONS.length) return null;
+          var bits = "";
+          var counts = [];
+          for (var a = 0; a < AXES.length; a++) {
+            var second = 0;
+            for (var i = 0; i < PER_AXIS; i++) {
+              var v = answers[a * PER_AXIS + i];
+              if (v !== 0 && v !== 1) return null;
+              second += v;
+            }
+            var bit = second * 2 > PER_AXIS ? 1 : 0;
+            bits += bit;
+            counts.push(bit ? second : PER_AXIS - second);
+          }
+          return { bits: bits, code: codeOf(bits), counts: counts };
+        }
+
+        function codeOf(bits) {
+          return AXES.map(function (axis, i) { return axis.poles[Number(bits.charAt(i))]; }).join("");
+        }
+
+        function partnerOf(bits) {
+          return bits.split("").map(function (b) { return b === "0" ? "1" : "0"; }).join("");
+        }
+
+        function strengthOf(count) {
+          return count === PER_AXIS ? "強め" : "やや";
+        }
+        /* LOGIC-END */
+
+        var SUPPORT = {
+          ops: { label: "Recruit AI Opsを見る", url: "/lp/recruit-ai-ops/" },
+          rpo: { label: "AI RPO（採用代行）を見る", url: "/lp/rpo/" },
+          alumni: { label: "アルムナイ採用支援を見る", url: "/lp/alumni/" },
+          shindan: { label: "無料採用診断を受ける", url: "/shindan/" },
+          consult: { label: "無料相談を申し込む", url: null },
+          pr: { label: "採用広報の進め方を無料相談で聞く", url: null }
+        };
+
+        /* TYPES-START */
+        var TYPES = {
+          "攻数速型": {
+            name: "スカウト量産工場長", phrase: "数字で回すスカウト工場",
+            summary: "送る数と返信率を見ながら、スカウトを止めずに回します。型とAIを使うので、担当者が変わっても作業のペースが落ちにくい採用です。",
+            good: "量と速度の両立が得意です。候補者を集めて声をかけるまでの流れが決まっていて、数字を見てすぐ打ち手を変えられます。",
+            weak: "効率を上げるほど、文面はどうしても似てきます。受け取る側に「自分に向けた文面だ」と感じてもらう工夫があると、さらに強くなります。",
+            quote: "今週の送信数と返信率、まず見ましょう。",
+            voice: "返事を考えているうちに、次のご案内が届きました。",
+            stepTitle: "声をかけた理由を1行足す型",
+            step: "スカウトの冒頭に「経歴のどこを見て連絡したか」を書く欄を作り、そこだけは相手ごとに埋めてから送ります。",
+            support: "Recruit AI Ops", link: "ops"
+          },
+          "攻数速匠": {
+            name: "返信率のスナイパー", phrase: "狙って、速く、決める",
+            summary: "誰に声をかけるかを絞り込み、当たると思えばすぐ動きます。数字を確かめながら、担当者の読みで決めにいく採用です。",
+            good: "ターゲットの見立てが得意です。経歴の読み方が鋭く、返信が来そうな相手を短い時間で見つけられます。",
+            weak: "見立てが本人の中にあるので、本人が忙しいと採用も止まりがちです。考え方を少しずつ外に出せると、チームで動けるようになります。",
+            quote: "この人は返信が来ます。今日のうちに送りましょう。",
+            voice: "転職を考え始めたのが、どうして分かったのでしょう。",
+            stepTitle: "選定基準の言語化",
+            step: "直近で返信が来た5人を並べ、声をかけた決め手を1人につき3つ書き出して、次に選ぶときの基準にします。",
+            support: "RPO", link: "rpo"
+          },
+          "攻数丁型": {
+            name: "ピンポイント設計士", phrase: "狙いを絞って丁寧に",
+            summary: "対象を決めて、文面や送る順番を組み立ててから声をかけます。やり方を型にして、数字を見ながら少しずつ直していく採用です。",
+            good: "返信率の設計が得意です。誰に、何を、どの順で伝えるかを整理して、同じ品質で繰り返せます。",
+            weak: "準備を大切にする分、着手が後ろにずれることがあります。出してから直す範囲を決めておくと、動き出しが軽くなります。",
+            quote: "送る前に、対象の条件をもう一度そろえませんか。",
+            voice: "私の経歴を、ずいぶん読み込んでから連絡をくれたようです。",
+            stepTitle: "優先順位の固定",
+            step: "募集中の職種に順位をつけ、今週スカウトを送るのは上位2つまでと決めてから始めます。",
+            support: "Recruit AI Ops", link: "ops"
+          },
+          "攻数丁匠": {
+            name: "大物一本釣り師", phrase: "この人、と決めたら離さない",
+            summary: "条件に合う人を見極めたら、時間をかけて口説きます。相手の状況に合わせて伝え方を変え、入社まで付き合う採用です。",
+            good: "口説きの深さが持ち味です。相手が迷う理由をつかみ、その人の判断に役立つ情報を、裏づけと一緒に届けられます。",
+            weak: "1人に力を注ぐので、何人も同時に進めるのは負担になりがちです。状況が一目で分かる形にしておくと、抜けを防げます。",
+            quote: "あの方には、来月もう一度連絡します。",
+            voice: "一度お断りしたのに、忘れた頃にいい話を持ってきてくれます。",
+            stepTitle: "候補者管理の台帳化",
+            step: "追いかけている人を1つの表にまとめ、「次に連絡する日」と「その理由」を全員分埋めます。",
+            support: "RPO", link: "rpo"
+          },
+          "攻人速型": {
+            name: "熱血スカウト番長", phrase: "熱意で候補者を動かす",
+            summary: "自分から声をかけ、会って手応えがあればすぐ次へ進めます。連絡や日程調整の流れは型にして、熱が冷めないうちに決める採用です。",
+            good: "応募直後の熱量を保つのが得意です。返事と次の予定を早く出すので、候補者の気持ちが離れにくくなります。",
+            weak: "手応えを大事にする分、人によって評価が分かれることがあります。同じ観点で話せる場があると、速く決める良さがもっと生きます。",
+            quote: "いい人でした。明日、次の面接を入れます。",
+            voice: "面接の帰り道に、もう次の日程が届いていました。",
+            stepTitle: "評価基準のすり合わせ",
+            step: "面接官どうしで30分取り、直近の候補者1人を例に「通す理由」と「見送る理由」を言葉にしてそろえます。",
+            support: "RPO", link: "rpo"
+          },
+          "攻人速匠": {
+            name: "口説きの魔法使い", phrase: "会えば決まる",
+            summary: "声をかけて会うところまで持ち込み、その場の対話で心をつかみます。担当者の勘と話し方を武器に、早く決める採用です。",
+            good: "面談で信頼を得るのが得意です。相手が本当に気にしていることを引き出し、その場で答えを返せます。",
+            weak: "話の中身が担当者の記憶だけに残りがちです。短いメモがあるだけで、次の面接官にも良い流れを渡せます。",
+            quote: "とりあえず一度、話しませんか。",
+            voice: "気づいたら、転職の予定がなかった私が次の面接の話をしていました。",
+            stepTitle: "面談メモの型づくり",
+            step: "面談の直後に「転職の理由」「気にしていること」「次に伝えること」の3項目だけを書く欄を用意します。",
+            support: "無料相談", link: "consult"
+          },
+          "攻人丁型": {
+            name: "候補者のバディ", phrase: "声をかけて、寄り添う",
+            summary: "自分から声をかけた相手を、入社の日まで丁寧に支えます。連絡の段取りを決めて、誰も置き去りにしない採用です。",
+            good: "辞退を防ぐのが得意です。不安が大きくなる前に気づき、決まった手順で抜けなくフォローできます。",
+            weak: "一人ひとりに手をかけるほど、工数は膨らみます。任せられる作業を分けると、対話に使う時間を守れます。",
+            quote: "何か気になっていること、ありませんか。",
+            voice: "聞こうと思っていたことが、聞く前に届きました。",
+            stepTitle: "定型業務のAI化",
+            step: "日程調整や案内文など、毎回ほぼ同じ連絡を1つ選び、ひな形とAIで下書きする形に切り替えます。",
+            support: "Recruit AI Ops", link: "ops"
+          },
+          "攻人丁匠": {
+            name: "ご縁のキューピッド", phrase: "一人ひとりと縁を作る",
+            summary: "気になる人に声をかけ、すぐの応募にこだわらず関係を続けます。相手の事情に合わせて、良いタイミングを一緒に探す採用です。",
+            good: "長く続く関係を作るのが得意です。一度会った人のことをよく覚えていて、時間がたっても自然に声をかけ直せます。",
+            weak: "担当者が覚えていられる人数には限りがあります。やり取りを残しておくと、縁をチーム全体に広げられます。",
+            quote: "今すぐでなくて大丈夫です。また連絡しますね。",
+            voice: "子どもの進学の話まで覚えていてくれました。",
+            stepTitle: "接触履歴の見える化",
+            step: "これまで会った人を一覧にして、最後に話した日と内容を1行ずつ書き、半年以上空いた人から連絡します。",
+            support: "アルムナイ運用", link: "alumni"
+          },
+          "縁数速型": {
+            name: "応募導線の交通整理人", phrase: "集まる仕組みを数字で直す",
+            summary: "応募や紹介が入ってくる道筋を整え、どこで人が減っているかを数字で追います。直せる所からすぐ手を付ける採用です。",
+            good: "歩留まりの改善が得意です。応募から内定までの流れを分けて見て、効きそうな所を素早く直せます。",
+            weak: "数字を追っていると、一人ひとりの事情は見えにくくなります。ときどき辞退の理由を直接聞くと、打ち手の精度が上がります。",
+            quote: "どの段階で減っているか、そこから見ましょう。",
+            voice: "応募がとても簡単でした。担当の方の顔は、まだ知りません。",
+            stepTitle: "離脱ポイントの特定",
+            step: "直近3か月の応募者数を、書類、面接、内定の段階ごとに並べ、いちばん減っている1か所を決めます。",
+            support: "無料採用診断", link: "shindan"
+          },
+          "縁数速匠": {
+            name: "求人のバズ職人", phrase: "求人を売れる形にする",
+            summary: "求人票や発信を工夫して、人が自然に集まる状態を作ります。反応の数字を見ながら、担当者の感覚で素早く作り替える採用です。",
+            good: "求人票と発信の企画が得意です。仕事の魅力を読み手の言葉に置き換え、反応を見てすぐ次の案を出せます。",
+            weak: "当たる書き方が、担当者の感覚に集まりやすいタイプです。うまくいった理由を残すと、ほかの人も再現できます。",
+            quote: "この見出し、さっそく差し替えてみます。",
+            voice: "求人の一行目が気になって、つい最後まで読みました。",
+            stepTitle: "訴求の型づくり",
+            step: "反応がよかった求人や投稿を3本選び、誰に向けて、何を、どの順で伝えたかを1枚にまとめます。",
+            support: "採用広報支援", link: "pr"
+          },
+          "縁数丁型": {
+            name: "おかえりの門番", phrase: "退職者を資産にする",
+            summary: "退職した人や社員の知り合いとのつながりを、記録と手順で守ります。連絡できた人数を確かめながら、時間をかけて戻る道を整える採用です。",
+            good: "再雇用と紹介の土台づくりが得意です。誰といつ連絡を取るかを決め、担当が変わっても関係が切れないようにできます。",
+            weak: "成果が出るまでには時間がかかります。連絡できた人数など手前の数字を置くと、周りにも進み具合が伝わります。",
+            quote: "辞める日に、次につながる案内を渡しましょう。",
+            voice: "辞めて3年たちますが、近況のお知らせは今も届きます。",
+            stepTitle: "同意取得と台帳整備",
+            step: "退職時の手続きに、退職後の連絡に同意するかを確認する項目を加え、同意した人を1つの台帳にまとめます。",
+            support: "AlumNET（アルムナイ運用）", link: "alumni"
+          },
+          "縁数丁匠": {
+            name: "交流会の宴会部長", phrase: "人の輪を回す",
+            summary: "イベントや交流の場を開いて、人のつながりから応募を生みます。参加者の数や反応を確かめつつ、場の空気は担当者の工夫で作る採用です。",
+            good: "イベントと交流の場づくりが得意です。初めて来た人も話しやすいように、人と人を上手につなげます。",
+            weak: "場の良さは、数字だけでは説明しにくいものです。何を成果と見るかを先に決めると、社内の協力を得やすくなります。",
+            quote: "次の会、誰を誰に引き合わせましょうか。",
+            voice: "ご飯を食べに行っただけのつもりが、社員の方と仲良くなっていました。",
+            stepTitle: "KPIの置き方",
+            step: "次のイベントの前に、「後日もう一度話す人の数」のように追う数字を1つだけ決めておきます。",
+            support: "アルムナイ運用", link: "alumni"
+          },
+          "縁人速型": {
+            name: "現場巻き込み番長", phrase: "現場を味方につける",
+            summary: "社員を巻き込んで紹介や面接を進め、良いと思えばすぐ決めます。頼み方や流れを型にして、現場が動きやすくする採用です。",
+            good: "面接官の協力を得るのが得意です。何をいつまでにしてほしいかを分かりやすく伝え、選考を速く回せます。",
+            weak: "現場ごとの感覚が、そのまま合否の基準になることがあります。最低限の共通項目があると、現場の協力がもっと生きます。",
+            quote: "現場の皆さん、30分だけください。",
+            voice: "面接で会った方が、そのまま職場を案内してくれました。",
+            stepTitle: "評価基準の合意",
+            step: "募集部署の責任者と、必ず確かめる項目を3つに絞って紙1枚にし、面接の前に配ります。",
+            support: "RPO", link: "rpo"
+          },
+          "縁人速匠": {
+            name: "会社の看板", phrase: "会社の空気で惹きつける",
+            summary: "担当者自身が会社の顔になり、人柄に引かれて人が集まります。会って感じが合えば、早めに話を進める採用です。",
+            good: "候補者に安心してもらうのが得意です。飾らない言葉で職場の様子を伝え、入社後の姿を思い描いてもらえます。",
+            weak: "魅力が担当者の人柄に乗っているので、ほかの人が同じようにやるのは簡単ではありません。言葉にしておくと、会社の魅力として残ります。",
+            quote: "うちの雰囲気は、来てもらえれば分かります。",
+            voice: "会社説明より、あの方の話で決めました。",
+            stepTitle: "魅力の言語化",
+            step: "最近入社した3人に「決め手になった場面」を聞き、本人の言葉のまま書き留めます。",
+            support: "採用広報支援", link: "pr"
+          },
+          "縁人丁型": {
+            name: "入社後のお守り", phrase: "入社後まで見て採る",
+            summary: "紹介や縁で出会った人と時間をかけて話し、働き始めた後まで考えて決めます。受け入れの手順も整える採用です。",
+            good: "定着につながる支え方が得意です。入社前の不安を拾い、配属後の面談まで決まった流れでつなげます。",
+            weak: "丁寧に見るほど、決まるまでの時間は長くなります。各段階の期限があると、良い候補者を待たせずに済みます。",
+            quote: "入社して1か月たったら、また話しましょう。",
+            voice: "内定の連絡より先に、配属先の人の話を聞けました。",
+            stepTitle: "選考リードタイムの基準化",
+            step: "応募から書類の返事、面接、内定まで、それぞれ何日以内に進めるかを決めて関係者に共有します。",
+            support: "無料相談", link: "consult"
+          },
+          "縁人丁匠": {
+            name: "キャリア相談の駆け込み寺", phrase: "候補者の人生相談に乗る",
+            summary: "応募するかどうかの前に、相手のこれからを一緒に考えます。深い対話を重ねて、縁が次の縁を呼ぶ採用です。",
+            good: "深い信頼を築き、そこから紹介が続いていくのが持ち味です。相手に合わない話は正直に伝えるので、長く頼られます。",
+            weak: "親身になるほど、担当者の負担は大きくなります。引き受ける範囲を決めることは、相談を長く続けるためにも役立ちます。",
+            quote: "うちに来るかは別として、まず話を聞かせてください。",
+            voice: "他社の内定の相談まで、真剣に聞いてくれました。",
+            stepTitle: "対応範囲の線引き",
+            step: "1人あたりの面談の回数と時間の目安を決め、範囲を超える相談は別の人や窓口につなぐと決めておきます。",
+            support: "無料相談", link: "consult"
+          }
+        };
+        /* TYPES-END */
+
+        var SHARE_URL = "https://alum-net.jp/shindan-type/";
+        var ALL_BITS = [];
+        for (var n = 0; n < 16; n++) ALL_BITS.push(("000" + n.toString(2)).slice(-4));
+
+        var STORE_KEY = "shindan-type-answers";
+        var TAP_GUARD_MS = 350;
+        var guardUntil = 0; /* 質問が切り替わった直後のタップは受け付けない */
+        var answers = [];
+        var index = 0;
+        var own = null; /* このページで診断した結果。一覧から見ただけのときは null */
+        var locked = null;
+
+        function $(id) { return document.getElementById(id); }
+
+        function setText(id, text) { $(id).textContent = text; }
+
+        /* 将来の計測用。dataLayer がなければ何もしない。回答内容は渡さない。 */
+        function track(event, detail) {
+          try {
+            var layer = window.dataLayer;
+            if (!layer || typeof layer.push !== "function") return;
+            var data = { event: event };
+            for (var key in detail) data[key] = detail[key];
+            layer.push(data);
+          } catch (e) {}
+        }
+
+        function show(screen) {
+          ["intro", "quiz", "result"].forEach(function (name) {
+            $("screen-" + name).hidden = name !== screen;
+          });
+          window.scrollTo(0, 0);
+        }
+
+        function clearPending() {
+          if (locked !== null) window.clearTimeout(locked);
+          locked = null;
+        }
+
+        function setHash(hash) {
+          try {
+            history.replaceState(null, "", window.location.pathname + window.location.search + hash);
+          } catch (e) {}
+        }
+
+        function saveAnswers() {
+          try { window.sessionStorage.setItem(STORE_KEY, JSON.stringify(answers)); } catch (e) {}
+        }
+
+        function clearAnswers() {
+          try { window.sessionStorage.removeItem(STORE_KEY); } catch (e) {}
+        }
+
+        function restoreOwn() {
+          try { own = diagnose(JSON.parse(window.sessionStorage.getItem(STORE_KEY))); } catch (e) {}
+        }
+
+        function start() {
+          clearPending();
+          clearAnswers();
+          answers = [];
+          index = 0;
+          own = null;
+          setHash("");
+          show("quiz");
+          renderQuestion();
+          track("shindan_type_start");
+        }
+
+        function renderQuestion() {
+          var q = QUESTIONS[index];
+          setText("q-count", "質問 " + (index + 1) + " / " + QUESTIONS.length);
+          setText("q-pct", Math.round(index / QUESTIONS.length * 100) + "%");
+          $("progress").setAttribute("aria-valuenow", String(index));
+          $("progress-fill").style.width = (index / QUESTIONS.length * 100) + "%";
+          setText("q-text", q[0]);
+
+          var box = $("choices");
+          box.textContent = "";
+          [0, 1].forEach(function (value) {
+            var button = document.createElement("button");
+            button.type = "button";
+            button.className = "choice" + (answers[index] === value ? " selected" : "");
+            button.textContent = q[value + 1];
+            button.setAttribute("aria-pressed", String(answers[index] === value));
+            button.addEventListener("click", function () { choose(value, button); });
+            box.appendChild(button);
+          });
+          $("btn-back").hidden = index === 0;
+          $("q-text").focus({ preventScroll: true });
+          guardUntil = Date.now() + TAP_GUARD_MS;
+        }
+
+        function choose(value, button) {
+          if (locked !== null) return;
+          if (Date.now() < guardUntil) {
+            guardUntil = Date.now() + TAP_GUARD_MS;
+            return;
+          }
+          answers[index] = value;
+          Array.prototype.forEach.call($("choices").children, function (el) {
+            el.classList.toggle("selected", el === button);
+          });
+          locked = window.setTimeout(function () {
+            locked = null;
+            if (index < QUESTIONS.length - 1) {
+              index++;
+              renderQuestion();
+              return;
+            }
+            own = diagnose(answers);
+            saveAnswers();
+            setHash("#t=" + own.bits);
+            renderResult(own.bits);
+            track("shindan_type_complete", { shindan_type: own.code });
+          }, 180);
+        }
+
+        function ctaHref(code) {
+          var params = new URLSearchParams();
+          var ref = new URLSearchParams(window.location.search).get("ref");
+          if (ref) params.set("ref", ref);
+          params.set("type", code);
+          return "/shindan/?" + params.toString();
+        }
+
+        function el(tag, text) {
+          var node = document.createElement(tag);
+          if (text !== undefined) node.textContent = text;
+          return node;
+        }
+
+        function renderResult(bits) {
+          var code = codeOf(bits);
+          var type = TYPES[code];
+          var mine = own !== null && own.bits === bits;
+
+          setText("r-label", mine ? "あなたの採用タイプは（" + code + "）" : "タイプ紹介（" + code + "）");
+          setText("r-name", type.name);
+          setText("r-catch", type.phrase);
+
+          var tiles = $("r-tiles");
+          tiles.textContent = "";
+          tiles.setAttribute("aria-label", code);
+          code.split("").forEach(function (ch) { tiles.appendChild(el("span", ch)); });
+
+          var strengths = $("r-strengths");
+          strengths.textContent = "";
+          strengths.hidden = !mine;
+          if (mine) {
+            AXES.forEach(function (axis, i) {
+              var item = el("li", axis.name + "：");
+              item.appendChild(el("b", axis.poles[Number(own.bits.charAt(i))] + " " + strengthOf(own.counts[i])));
+              strengths.appendChild(item);
+            });
+          }
+
+          setText("r-summary", type.summary);
+          setText("r-good", type.good);
+          setText("r-weak", type.weak);
+          setText("r-quote", "「" + type.quote + "」");
+          setText("r-voice", type.voice);
+
+          var partnerBits = partnerOf(bits);
+          var partnerCode = codeOf(partnerBits);
+          $("r-partner").href = "#t=" + partnerBits;
+          setText("r-partner-code", partnerCode);
+          setText("r-partner-name", TYPES[partnerCode].name);
+
+          var words = $("r-words");
+          words.textContent = "";
+          AXES.forEach(function (axis, i) {
+            var bit = Number(bits.charAt(i));
+            var row = el("div");
+            row.appendChild(el("dt", axis.poles[bit]));
+            row.appendChild(el("dd", axis.words[bit]));
+            words.appendChild(row);
+          });
+
+          setText("r-step-title", type.stepTitle);
+          setText("r-step", type.step);
+          setText("r-support-name", type.support);
+          var support = SUPPORT[type.link];
+          var link = $("r-support-link");
+          var ctaCode = own ? own.code : code;
+          link.textContent = support.label;
+          if (type.link === "shindan") {
+            link.href = ctaHref(ctaCode);
+          } else {
+            link.href = support.url || $("cta-consult").href;
+          }
+          if (support.url) {
+            link.removeAttribute("target");
+            link.removeAttribute("rel");
+          } else {
+            link.target = "_blank";
+            link.rel = "noopener";
+          }
+
+          $("cta-shindan").href = ctaHref(ctaCode);
+
+          $("r-share").hidden = !mine;
+          $("btn-take").hidden = mine || own !== null;
+          $("to-mine").hidden = mine || own === null;
+          if (own) $("to-mine").href = "#t=" + own.bits;
+          $("btn-restart").hidden = own === null;
+          setText("copy-status", "");
+          if (mine) {
+            var text = "私の採用タイプは『" + type.name + "』（" + code + "）でした。 #採用タイプ診断";
+            var url = encodeURIComponent(SHARE_URL);
+            $("share-x").href = "https://twitter.com/intent/tweet?text=" + encodeURIComponent(text) + "&url=" + url;
+            $("share-linkedin").href = "https://www.linkedin.com/sharing/share-offsite/?url=" + url;
+            $("share-threads").href = "https://www.threads.net/intent/post?text=" + encodeURIComponent(text + "\n" + SHARE_URL);
+          }
+
+          Array.prototype.forEach.call($("r-list").querySelectorAll("a"), function (a) {
+            if (a.getAttribute("href") === "#t=" + bits) a.setAttribute("aria-current", "true");
+            else a.removeAttribute("aria-current");
+          });
+
+          show("result");
+          $("r-name").focus({ preventScroll: true });
+        }
+
+        /* #t=0101 の形だけを受け付ける。それ以外は導入画面を表示する。 */
+        function route() {
+          clearPending();
+          var match = /^#t=([01]{4})$/.exec(window.location.hash);
+          if (match) renderResult(match[1]);
+          else show("intro");
+        }
+
+        function copyLink() {
+          function done() {
+            setText("copy-status", "リンクをコピーしました。");
+            track("shindan_type_share", { share_method: "copy" });
+          }
+          function fallback() {
+            var area = document.createElement("textarea");
+            area.value = SHARE_URL;
+            area.setAttribute("readonly", "");
+            area.style.position = "fixed";
+            area.style.opacity = "0";
+            document.body.appendChild(area);
+            area.select();
+            var ok = false;
+            try { ok = document.execCommand("copy"); } catch (e) {}
+            document.body.removeChild(area);
+            $("share-copy").focus();
+            if (ok) done();
+            else setText("copy-status", "コピーできませんでした。次のURLを選んでコピーしてください：" + SHARE_URL);
+          }
+          if (navigator.clipboard && navigator.clipboard.writeText) {
+            navigator.clipboard.writeText(SHARE_URL).then(done, fallback);
+          } else {
+            fallback();
+          }
+        }
+
+        ALL_BITS.forEach(function (bits) {
+          var code = codeOf(bits);
+          var item = el("li");
+          var a = el("a");
+          a.href = "#t=" + bits;
+          a.appendChild(el("b", code));
+          a.appendChild(el("span", TYPES[code].name));
+          item.appendChild(a);
+          $("r-list").appendChild(item);
+        });
+
+        $("btn-start").addEventListener("click", start);
+        $("btn-take").addEventListener("click", start);
+        $("btn-restart").addEventListener("click", start);
+        $("btn-back").addEventListener("click", function () {
+          if (locked !== null || index === 0) return;
+          index--;
+          renderQuestion();
+        });
+        $("share-copy").addEventListener("click", copyLink);
+        Array.prototype.forEach.call(document.querySelectorAll("a[data-share]"), function (a) {
+          a.addEventListener("click", function () {
+            track("shindan_type_share", { share_method: a.getAttribute("data-share") });
+          });
+        });
+        window.addEventListener("hashchange", route);
+        restoreOwn();
+        route();
+      })();
+    </script>
+  </body>
+</html>
